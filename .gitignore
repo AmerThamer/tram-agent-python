@@ -1,0 +1,9 @@
+gtfs_data/
+budapest_gtfs.zip
+__pycache__/
+*.pyc
+.venv/
+.venv1/
+.vscode/
+.idea/
+cache/
